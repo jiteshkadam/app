@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ValidationSuite">
+    <test name="TitleValidationTest">
+        <classes>
+            <class name="practical11.GoogleTitleValidationTest36" />
+        </classes>
+    </test>
+</suite>

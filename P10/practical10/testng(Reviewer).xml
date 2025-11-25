@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ReviewerSuite">
+    <test name="ShortlistScenario">
+        <parameter name="reviewer1_marks" value="4.5"/>
+        <parameter name="reviewer2_marks" value="4.2"/>
+        <classes>
+            <class name="practical10.ReviewerTest36"/>
+        </classes>
+    </test>
+    <test name="RejectScenario">
+        <parameter name="reviewer1_marks" value="3.5"/>
+        <parameter name="reviewer2_marks" value="4.0"/>
+        <classes>
+            <class name="practical10.ReviewerTest36"/>
+        </classes>
+    </test>
+</suite>

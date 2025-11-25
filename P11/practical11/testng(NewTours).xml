@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="RegressionSuite">
+    <test name="LoginRegressionTest">
+        <classes>
+            <class name="practical11.NewToursLoginRegressionTest36" />
+        </classes>
+    </test>
+</suite>
